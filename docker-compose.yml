@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: rek
+      POSTGRES_PASSWORD: rek   # local development only
+      POSTGRES_DB: rek
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rek"]
+      interval: 2s
+      retries: 30

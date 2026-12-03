@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rag-eval-kit"
+version = "0.1.0"
+description = "Help-centre Q&A with citations and measurable retrieval and answer quality."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Mateen Rahmat" }]
+dependencies = [
+    # Provider abstraction (mock, OpenAI, Anthropic), pinned to a commit.
+    "agent-eval-harness @ https://github.com/Mateen-Rahmat/agent-eval-harness/archive/e9e5d38c3fdd37fbf3272d9284225bb7dd24e0a8.tar.gz",
+    "numpy>=1.26",
+    "pypdf>=4.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+pg = ["psycopg[binary]>=3.1", "pgvector>=0.2"]
+openai = ["openai>=1.40"]
+anthropic = ["anthropic>=0.40"]
+dev = ["pytest>=8.0", "ruff>=0.6", "fpdf2>=2.7"]
+
+[project.scripts]
+rek = "rek.cli:main"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rek"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["pg: needs a running Postgres with pgvector (set REK_PG_DSN)"]
