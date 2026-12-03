@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: rek
+          POSTGRES_PASSWORD: rek
+          POSTGRES_DB: rek
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U rek"
+          --health-interval 2s
+          --health-retries 30
+    env:
+      AEH_PROVIDER: mock
+      REK_PG_DSN: postgresql://rek:rek@localhost:5432/rek
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install -e ".[dev,pg,ui]"
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Test (including pgvector integration)
+        run: pytest -q
+      - name: Evaluate against pgvector
+        run: make eval-pg
+      - name: Demo
+        run: make demo
