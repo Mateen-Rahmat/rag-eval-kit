@@ -1,0 +1,125 @@
+# 30 labelled questions over docs_corpus/. Each question lists one or more
+# evidence strings copied verbatim from the source documents. A retrieved chunk
+# is relevant if it contains an evidence string (whitespace-normalised), which
+# keeps the labels independent of how the documents are chunked.
+questions:
+  - id: q01
+    question: How long do I have to return an item?
+    evidence: ["return most items within 30 days of delivery"]
+    answer: Within 30 days of delivery, unused and in original packaging.
+  - id: q02
+    question: Is there a fee for returning opened electronics?
+    evidence: ["a 15% restocking fee applies unless the item is faulty"]
+    answer: Yes, a 15% restocking fee unless the item is faulty.
+  - id: q03
+    question: How long until my refund shows up on my card?
+    evidence: ["Card refunds usually appear within 5 to 10 business days"]
+    answer: Usually 5 to 10 business days after the return is approved.
+  - id: q04
+    question: Do you refund the original shipping cost when I return something?
+    evidence: ["Original shipping charges are not refunded unless the return is because of our mistake"]
+    answer: No, unless the return is because of the store's mistake.
+  - id: q05
+    question: Can I exchange shoes for a different size?
+    evidence: ["We do not process direct exchanges"]
+    answer: No direct exchanges; return for a refund and place a new order.
+  - id: q06
+    question: How much does express shipping cost?
+    evidence: ["Express shipping costs $14.99 regardless of order value"]
+    answer: $14.99 regardless of order value.
+  - id: q07
+    question: What is the minimum order for free shipping?
+    evidence: ["Standard shipping is free on orders over $50"]
+    answer: Standard shipping is free on orders over $50.
+  - id: q08
+    question: My parcel says delivered but it is not here. What should I do?
+    evidence: ["wait 48 hours because carriers sometimes mark parcels as delivered early"]
+    answer: Check with neighbours and the mailroom, wait 48 hours, then contact support for a reship or refund.
+  - id: q09
+    question: Who pays customs duties on international orders?
+    evidence: ["Customs duties and import taxes are paid by the customer on delivery"]
+    answer: The customer pays duties and import taxes on delivery.
+  - id: q10
+    question: What is the cutoff time for same-day dispatch?
+    evidence: ["Orders placed before 2pm Eastern Time on a business day are dispatched the same day"]
+    answer: 2pm Eastern Time on a business day.
+  - id: q11
+    question: Can I cancel my order after it has shipped?
+    evidence: ["Once the status is \"Shipped\", the order cannot be cancelled"]
+    answer: No; once shipped it cannot be cancelled, but it can be returned after delivery.
+  - id: q12
+    question: Do I need to ask for a refund after cancelling an order?
+    evidence: ["Cancelled orders are refunded automatically to the original payment method"]
+    answer: No, cancelled orders are refunded automatically.
+  - id: q13
+    question: Can I add another item to an order I already placed?
+    evidence: ["Items cannot be added to an order that has already been placed"]
+    answer: No; place a second order, and within 1 hour support can combine shipping.
+  - id: q14
+    question: How long is the password reset link valid?
+    evidence: ["The reset link is valid for 30 minutes and can only be used once"]
+    answer: 30 minutes, and it works once.
+  - id: q15
+    question: My authenticator app codes keep getting rejected. Why?
+    evidence: ["check that the time on your phone is set automatically"]
+    answer: The phone clock may be wrong; set the time automatically.
+  - id: q16
+    question: How many failed logins lock my account and for how long?
+    evidence: ["After 5 failed sign-in attempts in a row, the account is locked for 15 minutes"]
+    answer: 5 failed attempts lock it for 15 minutes.
+  - id: q17
+    question: How long does it take to delete my account?
+    evidence: ["Deletion is completed within 30 days"]
+    answer: Within 30 days; tax records are kept for 7 years.
+  - id: q18
+    question: Do you accept bank transfers?
+    evidence: ["We do not accept cash on delivery or bank transfers"]
+    answer: No.
+  - id: q19
+    question: When is my card actually charged for an order?
+    evidence: ["charged when the order ships"]
+    answer: Authorised at order time, charged when the order ships.
+  - id: q20
+    question: I see two identical charges for one order. What happens?
+    evidence: ["one of them is usually a pending authorisation that will drop off", "If both are still there after 7 business days"]
+    answer: One is usually a pending authorisation; if both remain after 7 business days, support refunds the duplicate.
+  - id: q21
+    question: Can I use two promo codes on one order?
+    evidence: ["Only one promo code can be used per order"]
+    answer: No, only one promo code per order.
+  - id: q22
+    question: How do I get a VAT invoice with my company number?
+    evidence: ["update your billing details before placing the order"]
+    answer: Add the company and VAT number to billing details before ordering, then download the invoice from Orders.
+  - id: q23
+    question: How quickly do I need to report a damaged item?
+    evidence: ["report it within 7 days of delivery"]
+    answer: Within 7 days of delivery, with photos.
+  - id: q24
+    question: Do I have to send back a broken item that cost $15?
+    evidence: ["For items under $20 you do not need to return anything"]
+    answer: No, items under $20 do not need to be returned.
+  - id: q25
+    question: How long can I pause my Refill Club subscription?
+    evidence: ["pause the whole subscription for up to 3 months"]
+    answer: Up to 3 months.
+  - id: q26
+    question: When am I billed for a subscription delivery?
+    evidence: ["Each delivery is billed 2 days before it ships"]
+    answer: 2 days before each delivery ships.
+  - id: q27
+    question: Do gift cards expire?
+    evidence: ["Gift cards never expire"]
+    answer: No, they never expire.
+  - id: q28
+    question: The price dropped a week after I bought it. Can I get the difference?
+    evidence: ["drops within 14 days of your order, we refund the difference as store credit"]
+    answer: Yes, within 14 days the difference is refunded as store credit (not for clearance or flash sales).
+  - id: q29
+    question: How long is the warranty on an espresso machine?
+    evidence: ["are covered for 2 years"]
+    answer: 2 years, as a kitchen appliance.
+  - id: q30
+    question: When can I talk to a human agent?
+    evidence: ["from 8am to 8pm Eastern Time, Monday to Saturday"]
+    answer: 8am to 8pm Eastern Time, Monday to Saturday.
