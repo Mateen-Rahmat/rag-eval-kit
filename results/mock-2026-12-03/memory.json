@@ -1,0 +1,972 @@
+{
+  "strategies": {
+    "fixed": {
+      "summary": {
+        "n_chunks": 33,
+        "avg_chunk_chars": 427.9,
+        "recall@1": 0.7,
+        "recall@3": 0.9333,
+        "recall@5": 0.9333,
+        "mrr@10": 0.8111,
+        "faithfulness": 1.0,
+        "citation_accuracy": 1.0,
+        "cited_evidence_rate": 0.9
+      },
+      "questions": [
+        {
+          "id": "q01",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "returns-and-refunds#f0",
+          "answer": "# Returns and Refunds This article explains how to return an item and when you will get your money back [1]. ## Return window You can return most items within 30 days of delivery [1].",
+          "cited": [
+            "returns-and-refunds#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q02",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "returns-and-refunds#f0",
+          "answer": "Opened electronics can be returned within the same 30 days, but a 15% restocking fee applies unless the item is faulty [1]. # Returns and Refunds This article explains how to return an item and when you will get your money back [1].",
+          "cited": [
+            "returns-and-refunds#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q03",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 0.3333333333333333,
+          "top_chunk": "gift-cards#f1",
+          "answer": "## Expiry and refunds Gift cards never expire [1]. If you return an item paid for with a gift card, the refund goes back to a gift card [1].",
+          "cited": [
+            "gift-cards#f1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 0.0
+        },
+        {
+          "id": "q04",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "returns-and-refunds#f2",
+          "answer": "Original shipping charges are not refunded unless the return is because of our mistake [1]. ## What we offer You can choose a free replacement or a full refund, including the original shipping charge [2].",
+          "cited": [
+            "returns-and-refunds#f2",
+            "damaged-or-wrong-items#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q05",
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "rr": 0.0,
+          "top_chunk": "returns-and-refunds#f3",
+          "answer": "the size or colour you want [1]. ## Split shipments If some items ship from a different warehouse, your order may arrive in more than one parcel [3].",
+          "cited": [
+            "returns-and-refunds#f3",
+            "order-changes-and-cancellations#f2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 0.0
+        },
+        {
+          "id": "q06",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "shipping-and-delivery#f0",
+          "answer": "Express shipping costs $14.99 regardless of order value [1]. Express shipping takes 1 to 2 business days [1].",
+          "cited": [
+            "shipping-and-delivery#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q07",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 0.5,
+          "top_chunk": "order-changes-and-cancellations#f0",
+          "answer": "Standard shipping is free on orders over $50 [2]. Once the status is \"Shipped\", the order cannot be cancelled; you can return it after delivery instead [1].",
+          "cited": [
+            "order-changes-and-cancellations#f0",
+            "shipping-and-delivery#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q08",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 0.5,
+          "top_chunk": "shipping-and-delivery#f1",
+          "answer": "## Missing parcels If tracking says delivered but you cannot find the parcel, check with neighbours and your building's mailroom, and wait 48 hours because carriers sometimes mark parcels as delivered [1]. your building's mailroom, and wait 48 hours because carriers sometimes mark parcels as delivered early [2].",
+          "cited": [
+            "shipping-and-delivery#f1",
+            "shipping-and-delivery#f2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q09",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "shipping-and-delivery#f2",
+          "answer": "Customs duties and import taxes are paid by the customer on delivery and are not included in the price at checkout [1]. After 48 hours, contact us and we will either reship the order or refund it [1].",
+          "cited": [
+            "shipping-and-delivery#f2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q10",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "shipping-and-delivery#f0",
+          "answer": "Orders placed before 2pm Eastern Time on a business day are dispatched the same day; later orders are dispatched the next business day [1]. Ask the chat assistant for a person at any time; outside these hours it creates a ticket and an agent replies by email the next business day [2].",
+          "cited": [
+            "shipping-and-delivery#f0",
+            "contacting-support#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q11",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "order-changes-and-cancellations#f0",
+          "answer": "Once the status is \"Shipped\", the order cannot be cancelled; you can return it after delivery instead [1]. If you are charged after forgetting to cancel, contact us within 14 days and we will refund the delivery if it has not shipped yet [4].",
+          "cited": [
+            "order-changes-and-cancellations#f0",
+            "subscriptions#f1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q12",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "order-changes-and-cancellations#f0",
+          "answer": "Once the status is \"Shipped\", the order cannot be cancelled; you can return it after delivery instead [1]. Cancelled orders are refunded automatically to the original payment method [1].",
+          "cited": [
+            "order-changes-and-cancellations#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q13",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 0.5,
+          "top_chunk": "price-adjustments-and-discounts#f0",
+          "answer": "## Adding or removing items Items cannot be added to an order that has already been placed [2]. To add a company name or VAT number, update your billing details before placing the order; invoices cannot be edited afterwards [3].",
+          "cited": [
+            "order-changes-and-cancellations#f1",
+            "payments-and-billing#f3"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q14",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "account-security#f0",
+          "answer": "The reset link is valid for 30 minutes and can only be used once [1]. You can wait, or reset your password to unlock it straight away [4].",
+          "cited": [
+            "account-security#f0",
+            "account-security#f2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q15",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "account-security#f1",
+          "answer": "We recommend an authenticator app because SMS codes can be delayed [1]. If your authenticator codes are always rejected, check that the time on your phone is set automatically [1].",
+          "cited": [
+            "account-security#f1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q16",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 0.5,
+          "top_chunk": "account-security#f2",
+          "answer": "## Locked accounts After 5 failed sign-in attempts in a row, the account is locked for 15 minutes [2]. account is locked for 15 minutes [1].",
+          "cited": [
+            "account-security#f2",
+            "account-security#f1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q17",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "account-security#f3",
+          "answer": "## Deleting your account You can request account deletion under Account settings, Privacy [1]. account is locked for 15 minutes [2].",
+          "cited": [
+            "account-security#f3",
+            "account-security#f2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q18",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "payments-and-billing#f0",
+          "answer": "We do not accept cash on delivery or bank transfers [1]. # Payments and Billing ## Accepted payment methods We accept Visa, Mastercard, American Express, PayPal, Apple Pay and store gift cards [1].",
+          "cited": [
+            "payments-and-billing#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q19",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "payments-and-billing#f0",
+          "answer": "## When you are charged Your card is authorised when you place the order and charged when the order ships [1]. If an order ships in several parcels, you may see several charges that add up to the order total [1].",
+          "cited": [
+            "payments-and-billing#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q20",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "payments-and-billing#f1",
+          "answer": "## Double charges If you see two identical charges for one order, one of them is usually a pending authorisation that will drop off [1]. If an order ships in several parcels, you may see several charges that add up to the order total [2].",
+          "cited": [
+            "payments-and-billing#f1",
+            "payments-and-billing#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q21",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 0.5,
+          "top_chunk": "payments-and-billing#f1",
+          "answer": "## Promo codes Only one promo code can be used per order, and promo codes cannot be combined with other offers [2]. ## Double charges If you see two identical charges for one order, one of them is usually a pending authorisation that will drop off [1].",
+          "cited": [
+            "payments-and-billing#f1",
+            "payments-and-billing#f2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q22",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 0.5,
+          "top_chunk": "payments-and-billing#f2",
+          "answer": "To add a company name or VAT number, update your billing details before placing the [1]. To add a company name or VAT number, update your billing details before placing the order; invoices cannot be edited afterwards [2].",
+          "cited": [
+            "payments-and-billing#f2",
+            "payments-and-billing#f3"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q23",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "damaged-or-wrong-items#f0",
+          "answer": "# Damaged, Defective or Wrong Items ## Reporting a problem If an item arrives damaged, defective, or is not what you ordered, report it within 7 days of delivery [1]. Go to Orders, choose the item, and select \"Report a problem\" [1].",
+          "cited": [
+            "damaged-or-wrong-items#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q24",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "damaged-or-wrong-items#f1",
+          "answer": "## Do I need to send it back [1]. For items of $20 or more we send a prepaid return label, and the refund or replacement is processed as soon as the carrier scans the parcel, not when it reaches us [1].",
+          "cited": [
+            "damaged-or-wrong-items#f1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q25",
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "rr": 0.0,
+          "top_chunk": "subscriptions#f0",
+          "answer": "# Refill Club Subscriptions Refill Club delivers consumables such as coffee, filters and cleaning tablets on a schedule you choose, with 10% off every delivery [1]. You can also pause the whole subscription for up to 3 [1].",
+          "cited": [
+            "subscriptions#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 0.0
+        },
+        {
+          "id": "q26",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "subscriptions#f0",
+          "answer": "# Refill Club Subscriptions Refill Club delivers consumables such as coffee, filters and cleaning tablets on a schedule you choose, with 10% off every delivery [1]. ## Billing and schedule You can choose a delivery every 2, 4 or 8 weeks [1].",
+          "cited": [
+            "subscriptions#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q27",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "gift-cards#f0",
+          "answer": "## Expiry and refunds Gift cards never expire [1]. ## Expiry and refunds Gift cards never expire [2].",
+          "cited": [
+            "gift-cards#f0",
+            "gift-cards#f1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q28",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "price-adjustments-and-discounts#f0",
+          "answer": "# Price Adjustments and Discounts ## Price drop protection If the price of an item you bought drops within 14 days of your order, we refund the difference as store credit [1]. ## Student discount Students get 10% off full-price items after verifying their student status once a year [1].",
+          "cited": [
+            "price-adjustments-and-discounts#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q29",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "warranty-policy#f0",
+          "answer": "# Warranty Policy ## Coverage All products come with a 1-year limited warranty from the date of delivery [1]. Kitchen appliances, including espresso machines, blenders and kettles, are covered for 2 years [1].",
+          "cited": [
+            "warranty-policy#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q30",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "contacting-support#f0",
+          "answer": "## Human agents Human agents are available by chat and phone from 8am to 8pm Eastern Time, Monday to Saturday [1]. Ask the chat assistant for a person at any time; outside these hours it creates a ticket and an agent replies by email the next business day [1].",
+          "cited": [
+            "contacting-support#f0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        }
+      ]
+    },
+    "heading": {
+      "summary": {
+        "n_chunks": 50,
+        "avg_chunk_chars": 256.2,
+        "recall@1": 0.8333,
+        "recall@3": 0.9,
+        "recall@5": 1.0,
+        "mrr@10": 0.8917,
+        "faithfulness": 1.0,
+        "citation_accuracy": 1.0,
+        "cited_evidence_rate": 0.9
+      },
+      "questions": [
+        {
+          "id": "q01",
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 1.0,
+          "rr": 0.25,
+          "top_chunk": "returns-and-refunds#h0",
+          "answer": "This article explains how to return an item and when you will get your money back [1]. Return the item for a refund and place a new order for the size or colour you want [2].",
+          "cited": [
+            "returns-and-refunds#h0",
+            "returns-and-refunds#h4"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 0.0
+        },
+        {
+          "id": "q02",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "returns-and-refunds#h1",
+          "answer": "Opened electronics can be returned within the same 30 days, but a 15% restocking fee applies unless the item is faulty [1]. You can return most items within 30 days of delivery [1].",
+          "cited": [
+            "returns-and-refunds#h1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q03",
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 1.0,
+          "rr": 0.25,
+          "top_chunk": "gift-cards#h1",
+          "answer": "You can combine up to 3 gift cards in one order, and pay any remaining balance with a card or PayPal [1]. If you return an item paid for with a gift card, the refund goes back to a gift card [2].",
+          "cited": [
+            "gift-cards#h1",
+            "gift-cards#h2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 0.0
+        },
+        {
+          "id": "q04",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "returns-and-refunds#h3",
+          "answer": "Original shipping charges are not refunded unless the return is because of our mistake [1]. You can choose a free replacement or a full refund, including the original shipping charge [2].",
+          "cited": [
+            "returns-and-refunds#h3",
+            "damaged-or-wrong-items#h1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q05",
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 1.0,
+          "rr": 0.25,
+          "top_chunk": "account-security#h2",
+          "answer": "If some items ship from a different warehouse, your order may arrive in more than one parcel [2]. If you received a different item or colour from the one you ordered, we ship the correct item straight away by express and send a label for the wrong one [3].",
+          "cited": [
+            "order-changes-and-cancellations#h3",
+            "damaged-or-wrong-items#h3"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 0.0
+        },
+        {
+          "id": "q06",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "shipping-and-delivery#h0",
+          "answer": "Express shipping costs $14.99 regardless of order value [1]. Express shipping takes 1 to 2 business days [1].",
+          "cited": [
+            "shipping-and-delivery#h0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q07",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 0.5,
+          "top_chunk": "order-changes-and-cancellations#h0",
+          "answer": "Standard shipping is free on orders over $50 [2]. Once the status is \"Shipped\", the order cannot be cancelled; you can return it after delivery instead [1].",
+          "cited": [
+            "order-changes-and-cancellations#h0",
+            "shipping-and-delivery#h0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q08",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "shipping-and-delivery#h2",
+          "answer": "If tracking says delivered but you cannot find the parcel, check with neighbours and your building's mailroom, and wait 48 hours because carriers sometimes mark parcels as delivered early [1]. If an order ships in several parcels, you may see several charges that add up to the order total [3].",
+          "cited": [
+            "shipping-and-delivery#h2",
+            "payments-and-billing#h1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q09",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "shipping-and-delivery#h3",
+          "answer": "Customs duties and import taxes are paid by the customer on delivery and are not included in the price at checkout [1]. International delivery takes 7 to 14 business days [1].",
+          "cited": [
+            "shipping-and-delivery#h3"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q10",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "shipping-and-delivery#h0",
+          "answer": "Orders placed before 2pm Eastern Time on a business day are dispatched the same day; later orders are dispatched the next business day [1]. Ask the chat assistant for a person at any time; outside these hours it creates a ticket and an agent replies by email the next business day [2].",
+          "cited": [
+            "shipping-and-delivery#h0",
+            "contacting-support#h1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q11",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "order-changes-and-cancellations#h0",
+          "answer": "Once the status is \"Shipped\", the order cannot be cancelled; you can return it after delivery instead [1]. If you are charged after forgetting to cancel, contact us within 14 days and we will refund the delivery if it has not shipped yet [2].",
+          "cited": [
+            "order-changes-and-cancellations#h0",
+            "subscriptions#h3"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q12",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "order-changes-and-cancellations#h0",
+          "answer": "Once the status is \"Shipped\", the order cannot be cancelled; you can return it after delivery instead [1]. Cancelled orders are refunded automatically to the original payment method [1].",
+          "cited": [
+            "order-changes-and-cancellations#h0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q13",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "order-changes-and-cancellations#h2",
+          "answer": "Items cannot be added to an order that has already been placed [1]. To add a company name or VAT number, update your billing details before placing the order; invoices cannot be edited afterwards [4].",
+          "cited": [
+            "order-changes-and-cancellations#h2",
+            "payments-and-billing#h5"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q14",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "account-security#h0",
+          "answer": "The reset link is valid for 30 minutes and can only be used once [1]. You can wait, or reset your password to unlock it straight away [2].",
+          "cited": [
+            "account-security#h0",
+            "account-security#h2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q15",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "account-security#h1",
+          "answer": "You can protect your account with two-factor authentication (2FA) using an authenticator app or SMS codes [1]. We recommend an authenticator app because SMS codes can be delayed [1].",
+          "cited": [
+            "account-security#h1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q16",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "account-security#h2",
+          "answer": "After 5 failed sign-in attempts in a row, the account is locked for 15 minutes [1]. We will lock the account, cancel unshipped orders and help you regain access [2].",
+          "cited": [
+            "account-security#h2",
+            "account-security#h3"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q17",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "account-security#h4",
+          "answer": "You can request account deletion under Account settings, Privacy [1]. After 5 failed sign-in attempts in a row, the account is locked for 15 minutes [2].",
+          "cited": [
+            "account-security#h4",
+            "account-security#h2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q18",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "payments-and-billing#h0",
+          "answer": "We do not accept cash on delivery or bank transfers [1]. We accept Visa, Mastercard, American Express, PayPal, Apple Pay and store gift cards [1].",
+          "cited": [
+            "payments-and-billing#h0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q19",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "payments-and-billing#h1",
+          "answer": "Your card is authorised when you place the order and charged when the order ships [1]. If an order ships in several parcels, you may see several charges that add up to the order total [1].",
+          "cited": [
+            "payments-and-billing#h1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q20",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "payments-and-billing#h3",
+          "answer": "If you see two identical charges for one order, one of them is usually a pending authorisation that will drop off [1]. If an order ships in several parcels, you may see several charges that add up to the order total [2].",
+          "cited": [
+            "payments-and-billing#h3",
+            "payments-and-billing#h1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q21",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "payments-and-billing#h4",
+          "answer": "Only one promo code can be used per order, and promo codes cannot be combined with other offers [1]. If you see two identical charges for one order, one of them is usually a pending authorisation that will drop off [2].",
+          "cited": [
+            "payments-and-billing#h4",
+            "payments-and-billing#h3"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q22",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "payments-and-billing#h5",
+          "answer": "To add a company name or VAT number, update your billing details before placing the order; invoices cannot be edited afterwards [1]. Business customers can download a VAT invoice from the Orders page [1].",
+          "cited": [
+            "payments-and-billing#h5"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q23",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "damaged-or-wrong-items#h0",
+          "answer": "If an item arrives damaged, defective, or is not what you ordered, report it within 7 days of delivery [1]. Go to Orders, choose the item, and select \"Report a problem\" [1].",
+          "cited": [
+            "damaged-or-wrong-items#h0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q24",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "damaged-or-wrong-items#h2",
+          "answer": "For items of $20 or more we send a prepaid return label, and the refund or replacement is processed as soon as the carrier scans the parcel, not when it reaches us [1]. This article explains how to return an item and when you will get your money back [2].",
+          "cited": [
+            "damaged-or-wrong-items#h2",
+            "returns-and-refunds#h0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q25",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 0.5,
+          "top_chunk": "subscriptions#h0",
+          "answer": "Refill Club delivers consumables such as coffee, filters and cleaning tablets on a schedule you choose, with 10% off every delivery [1]. You can also pause the whole subscription for up to 3 months [2].",
+          "cited": [
+            "subscriptions#h0",
+            "subscriptions#h2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q26",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "subscriptions#h1",
+          "answer": "Each delivery is billed 2 days before it ships [1]. The next billing date is shown under Account settings, Subscriptions [1].",
+          "cited": [
+            "subscriptions#h1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q27",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "gift-cards#h2",
+          "answer": "Gift cards never expire [1]. If you return an item paid for with a gift card, the refund goes back to a gift card [1].",
+          "cited": [
+            "gift-cards#h2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q28",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "price-adjustments-and-discounts#h0",
+          "answer": "If the price of an item you bought drops within 14 days of your order, we refund the difference as store credit [1]. Students get 10% off full-price items after verifying their student status once a year [3].",
+          "cited": [
+            "price-adjustments-and-discounts#h0",
+            "price-adjustments-and-discounts#h2"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q29",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "warranty-policy#h0",
+          "answer": "All products come with a 1-year limited warranty from the date of delivery [1]. Kitchen appliances, including espresso machines, blenders and kettles, are covered for 2 years [1].",
+          "cited": [
+            "warranty-policy#h0"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        },
+        {
+          "id": "q30",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "rr": 1.0,
+          "top_chunk": "contacting-support#h1",
+          "answer": "Human agents are available by chat and phone from 8am to 8pm Eastern Time, Monday to Saturday [1]. Ask the chat assistant for a person at any time; outside these hours it creates a ticket and an agent replies by email the next business day [1].",
+          "cited": [
+            "contacting-support#h1"
+          ],
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "cited_evidence": 1.0
+        }
+      ]
+    }
+  },
+  "meta": {
+    "date": "2026-12-03T13:04:59+00:00",
+    "provider": "mock",
+    "model": "mock",
+    "embedder": "hash",
+    "store": "memory"
+  }
+}
