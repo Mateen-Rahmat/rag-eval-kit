@@ -97,3 +97,19 @@ def test_pgvector_store_matches_memory(corpus):
     ]
     pg.index(corpus, "heading")  # re-index must replace, not duplicate
     assert len(pg.retrieve(q, "heading", 1000)) == len(mem.retrieve(q, "heading", 1000))
+
+
+def test_web_api(monkeypatch):
+    from fastapi.testclient import TestClient
+
+    from rek.api import create_app
+
+    monkeypatch.delenv("REK_PG_DSN", raising=False)
+    client = TestClient(create_app(str(ROOT / "docs_corpus")))
+    info = client.get("/api/info").json()
+    assert len(info["documents"]) == 11 and info["store"] == "memory"
+    data = client.post("/api/ask", json={"question": "Do gift cards expire?", "k": 3}).json()
+    assert "never expire" in data["answer"]
+    assert any(c["cited"] for c in data["retrieved"]) and len(data["retrieved"]) == 3
+    assert client.post("/api/ask", json={"question": "x", "strategy": "bad"}).status_code == 422
+    assert client.get("/").status_code == 200

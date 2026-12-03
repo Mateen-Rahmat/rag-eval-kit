@@ -69,6 +69,15 @@ def cmd_eval(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_serve(args: argparse.Namespace) -> int:
+    import uvicorn
+
+    from rek.api import create_app
+
+    uvicorn.run(create_app(args.docs), host=args.host, port=args.port)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="rek", description="RAG with measurable quality")
     parser.add_argument("--docs", default="docs_corpus")
@@ -87,6 +96,11 @@ def main(argv: list[str] | None = None) -> int:
     p_eval.add_argument("--out", default="runs/eval.json")
     p_eval.add_argument("--retrieval-only", action="store_true")
     p_eval.set_defaults(func=cmd_eval)
+
+    p_serve = sub.add_parser("serve", help="Run the web UI")
+    p_serve.add_argument("--host", default="127.0.0.1")
+    p_serve.add_argument("--port", type=int, default=8000)
+    p_serve.set_defaults(func=cmd_serve)
 
     args = parser.parse_args(argv)
     return args.func(args)
